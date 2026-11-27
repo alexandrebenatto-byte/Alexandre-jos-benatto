@@ -1,0 +1,16 @@
+cost botoes = document.querySelectorAll("button")
+
+botoes.forEach(function (botao){
+let curtiu = false;
+botao.addEventListener("click", botaoClicado),
+function botaoClicado(){
+let texto = botao.qurySelector("span");
+if (curtiu === false){
+ texto.texCont++;
+ curtiu = true;
+ }else{
+ texto.texContent--;
+ curtiu = falso;
+  }
+ }
+});
