@@ -14,3 +14,16 @@ if (curtiu === false){
   }
  }
 });
+
+const btnTema Escuro = document.querySelector(".btn-tema-eacuro");
+
+btnTemaEscuro.addEventiListener("click", mudaTema);
+
+function mudaTema() {
+const corpoPagina = documento.body;
+if(corpoPagina.classList.contains("tema-escuro")) {
+ corpPagina.classList.remove("tema-escuro");
+} else {
+ corpoPagina.classList.add("tema-escuro");
+ }
+}
